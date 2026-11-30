@@ -5,7 +5,7 @@
     <title>UBC Sauder - Artificial Intelligence News</title>
     <link>https://www.sauder.ubc.ca/about-ubc-sauder/school-news/artificial-intelligence</link>
     <description>AI news from UBC Sauder School of Business</description>
-    <lastBuildDate>Mon, 23 Nov 2026 19:33:38 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 20:33:41 -0000</lastBuildDate>
     
     <item>
       <title><![CDATA[Progressing with Purpose: Adrianne Erdman's path across consulting, entrepreneurship, and tech to AI leader at Microsoft]]></title>
@@ -51,6 +51,15 @@
       <pubDate>Mon, 23 Feb 2026 00:00:00 -0000</pubDate>
       <enclosure url="https://www.sauder.ubc.ca/sites/default/files/2026-02/Singh_Bikramjeet_Headshot.jpg" type="image/jpeg" length="0"/>
       <media:content url="https://www.sauder.ubc.ca/sites/default/files/2026-02/Singh_Bikramjeet_Headshot.jpg" medium="image"/>
+    </item>
+    <item>
+      <title><![CDATA[UBC MBAN alum launches a career in AI consulting]]></title>
+      <link>https://www.sauder.ubc.ca/news/school-news/slopes-boardroom-how-ubc-mban-prepared-alum-ai-leadership</link>
+      <guid isPermaLink="true">https://www.sauder.ubc.ca/news/school-news/slopes-boardroom-how-ubc-mban-prepared-alum-ai-leadership</guid>
+      <description><![CDATA[Pivoting from audit analytics to AI consulting, Krutika Ramwani shares how the UBC MBAN program supported her journey.]]></description>
+      <pubDate>Thu, 30 Oct 2025 00:00:00 -0000</pubDate>
+      <enclosure url="https://www.sauder.ubc.ca/sites/default/files/2025-10/resized_MBAN-KRUTIKA%20RAMWANI%20%285%29-3.jpg" type="image/jpeg" length="0"/>
+      <media:content url="https://www.sauder.ubc.ca/sites/default/files/2025-10/resized_MBAN-KRUTIKA%20RAMWANI%20%285%29-3.jpg" medium="image"/>
     </item>
     <item>
       <title><![CDATA[Future in Focus: Dr. Mahesh Nagarajan on Bias, Hallucinations, and Building Better AI]]></title>
