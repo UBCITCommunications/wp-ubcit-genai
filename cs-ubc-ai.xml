@@ -4,8 +4,17 @@
     <title>UBC Computer Science - AI News</title>
     <link>https://www.cs.ubc.ca/category/tags/ai</link>
     <description>AI-tagged news from UBC Department of Computer Science</description>
-    <lastBuildDate>Mon, 30 Nov 2026 21:48:58 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 22:18:39 +0000</lastBuildDate>
     
+    <item>
+      <title><![CDATA[UBC Computer Science debuts 20 papers in top AI conference NeurIPS]]></title>
+      <link>https://www.cs.ubc.ca/news/2026/12/neurips2026</link>
+      <guid isPermaLink="true">https://www.cs.ubc.ca/news/2026/12/neurips2026</guid>
+      <description><![CDATA[From self-improving AI systems to a new context-aware memory mechanism, researchers present new papers at the 2026 Conference on Neural Information Processing…]]></description>
+      <pubDate>Fri, 04 Dec 2026 14:40:31 +0000</pubDate>
+      <enclosure url="https://www.cs.ubc.ca/sites/default/files/styles/story_thumb/public/2026-12/neurips26.jpg" type="image/jpeg" length="0"/>
+      <media:content url="https://www.cs.ubc.ca/sites/default/files/styles/story_thumb/public/2026-12/neurips26.jpg" medium="image"/>
+    </item>
     <item>
       <title><![CDATA[A single AI model simulates the behavior of many substances, from sliding sand to folding proteins]]></title>
       <link>https://www.cs.ubc.ca/news/2026/11/single-ai-model-simulates-behavior-many-substances-sliding-sand-folding-proteins</link>
@@ -86,15 +95,6 @@
       <pubDate>Thu, 28 May 2026 11:04:28 +0000</pubDate>
       <enclosure url="https://www.cs.ubc.ca/sites/default/files/styles/story_thumb/public/2026-05/dr-joanne-fox-teaches-a-class-at-orchard-commons_47755165092_o.jpg" type="image/jpeg" length="0"/>
       <media:content url="https://www.cs.ubc.ca/sites/default/files/styles/story_thumb/public/2026-05/dr-joanne-fox-teaches-a-class-at-orchard-commons_47755165092_o.jpg" medium="image"/>
-    </item>
-    <item>
-      <title><![CDATA[Dr. Kevin Leyton-Brown receives ACM-AAAI Allen Newell Award]]></title>
-      <link>https://www.cs.ubc.ca/news/2026/05/dr-kevin-leyton-brown-receives-acm-aaai-allen-newell-award</link>
-      <guid isPermaLink="true">https://www.cs.ubc.ca/news/2026/05/dr-kevin-leyton-brown-receives-acm-aaai-allen-newell-award</guid>
-      <description><![CDATA[UBC Professor Kevin Leyton-Brown honoured with major international computer science award for contributions to AI and machine learning The Association for…]]></description>
-      <pubDate>Wed, 27 May 2026 09:22:21 +0000</pubDate>
-      <enclosure url="https://www.cs.ubc.ca/sites/default/files/styles/story_thumb/public/2026-05/md8_1426.JPG" type="image/jpeg" length="0"/>
-      <media:content url="https://www.cs.ubc.ca/sites/default/files/styles/story_thumb/public/2026-05/md8_1426.JPG" medium="image"/>
     </item>
   </channel>
 </rss>
