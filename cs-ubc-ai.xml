@@ -4,8 +4,17 @@
     <title>UBC Computer Science - AI News</title>
     <link>https://www.cs.ubc.ca/category/tags/ai</link>
     <description>AI-tagged news from UBC Department of Computer Science</description>
-    <lastBuildDate>Mon, 07 Dec 2026 22:18:39 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 05:55:21 +0000</lastBuildDate>
     
+    <item>
+      <title><![CDATA[UBC Computer Science in the press:  AI safety, chatbot addiction, app design, data centres]]></title>
+      <link>https://www.cs.ubc.ca/news/2026/12/ubc-cs-press</link>
+      <guid isPermaLink="true">https://www.cs.ubc.ca/news/2026/12/ubc-cs-press</guid>
+      <description><![CDATA[Computer science professors share their latest research and weigh in on current topics in the field UBC Computer Science professors have been in the news this…]]></description>
+      <pubDate>Fri, 11 Dec 2026 14:46:10 +0000</pubDate>
+      <enclosure url="https://www.cs.ubc.ca/sites/default/files/styles/story_thumb/public/2026-12/inthepress.jpg" type="image/jpeg" length="0"/>
+      <media:content url="https://www.cs.ubc.ca/sites/default/files/styles/story_thumb/public/2026-12/inthepress.jpg" medium="image"/>
+    </item>
     <item>
       <title><![CDATA[UBC Computer Science debuts 20 papers in top AI conference NeurIPS]]></title>
       <link>https://www.cs.ubc.ca/news/2026/12/neurips2026</link>
@@ -86,15 +95,6 @@
       <pubDate>Thu, 02 Jul 2026 11:06:14 +0000</pubDate>
       <enclosure url="https://www.cs.ubc.ca/sites/default/files/styles/story_thumb/public/2026-07/icml.jpg" type="image/jpeg" length="0"/>
       <media:content url="https://www.cs.ubc.ca/sites/default/files/styles/story_thumb/public/2026-07/icml.jpg" medium="image"/>
-    </item>
-    <item>
-      <title><![CDATA[New curriculum preps undergrads for an AI-driven future]]></title>
-      <link>https://www.cs.ubc.ca/news/2026/05/new-curriculum-preps-undergrads-ai-driven-future</link>
-      <guid isPermaLink="true">https://www.cs.ubc.ca/news/2026/05/new-curriculum-preps-undergrads-ai-driven-future</guid>
-      <description><![CDATA[A new campus-wide 100-level course, and separate degree option in computer science, are designed to help UBC students succeed in an AI-driven future. This story…]]></description>
-      <pubDate>Thu, 28 May 2026 11:04:28 +0000</pubDate>
-      <enclosure url="https://www.cs.ubc.ca/sites/default/files/styles/story_thumb/public/2026-05/dr-joanne-fox-teaches-a-class-at-orchard-commons_47755165092_o.jpg" type="image/jpeg" length="0"/>
-      <media:content url="https://www.cs.ubc.ca/sites/default/files/styles/story_thumb/public/2026-05/dr-joanne-fox-teaches-a-class-at-orchard-commons_47755165092_o.jpg" medium="image"/>
     </item>
   </channel>
 </rss>
